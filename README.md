@@ -1,16 +1,43 @@
-# React + Vite
+# 💱 Currency Converter App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek and modern **React + Tailwind CSS** based Currency Converter that allows you to instantly convert one currency to another with real-time exchange rates. 🌍✨  
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🔄 Convert any currency to another in real-time  
+- 💰 Live exchange rates using API  
+- 🔁 Swap button to quickly switch between currencies  
+- 🎨 Clean and responsive UI using Tailwind CSS  
+- ⚡ Fast performance built with Vite + React  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧠 Tech Stack
 
-## Expanding the ESLint configuration
+- **React.js** – Frontend framework  
+- **Tailwind CSS** – For modern styling  
+- **Custom Hook (`useCurrencyInfo`)** – To fetch live currency rates  
+- **Vite** – For lightning-fast project setup  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Installation Steps
+
+1. **Clone this repository**
+   ```bash
+   git clone https://github.com/Sudeepsahu20/Currency-Converter.git
+
+2. Move into project folder
+
+cd Currency-Converter
+
+
+3. Install dependencies
+
+npm install
+
+
+4. Start development server
+
+npm run dev   
+
